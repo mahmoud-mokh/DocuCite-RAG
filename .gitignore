@@ -1,0 +1,29 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Local vector store indexes & temporary uploads
+data/index/
+*.faiss
+*.pkl
+
+# Eval outputs / artifacts
+eval/results/
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

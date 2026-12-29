@@ -1,0 +1,23 @@
+# Core UI
+streamlit>=1.57.0
+
+# LLM Providers (Groq via OpenAI-compatible SDK, OpenAI, Anthropic)
+openai>=1.60.0
+anthropic>=0.49.0
+
+# Embeddings & Vector Store (Local, Multilingual AR/EN, Zero API Cost)
+faiss-cpu>=1.9.0
+sentence-transformers>=3.0.0
+
+# Document Ingestion (PDF, DOCX, TXT)
+pypdf>=5.0.0
+python-docx>=1.1.0
+
+# Data Validation, Config & Utilities
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Optional Telegram Bot Adapter
+python-telegram-bot>=21.0

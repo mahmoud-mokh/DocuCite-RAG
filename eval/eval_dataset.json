@@ -1,0 +1,137 @@
+[
+  {
+    "id": "q01",
+    "language": "ar",
+    "in_scope": true,
+    "question": "ما هي مواعيد العمل الرسمية في عيادة النور التخصصية؟",
+    "expected_source": "AlNoor_Medical_Clinic_Policy_AR.docx",
+    "expected_page": 1,
+    "required_keywords": ["السبت", "الخميس", "9:00"]
+  },
+  {
+    "id": "q02",
+    "language": "ar",
+    "in_scope": true,
+    "question": "كم تبلغ رسوم الإلغاء المتأخر للموعد في العيادة ومتى تُطبق؟",
+    "expected_source": "AlNoor_Medical_Clinic_Policy_AR.docx",
+    "expected_page": 1,
+    "required_keywords": ["100", "12"]
+  },
+  {
+    "id": "q03",
+    "language": "ar",
+    "in_scope": true,
+    "question": "ما هو سعر كشف طب الأطفال وما مدة المتابعة المجانية؟",
+    "expected_source": "AlNoor_Medical_Clinic_Policy_AR.docx",
+    "expected_page": 2,
+    "required_keywords": ["500", "7"]
+  },
+  {
+    "id": "q04",
+    "language": "ar",
+    "in_scope": true,
+    "question": "كم تستغرق نتائج تحاليل المزارع البكتيرية في عيادة النور؟",
+    "expected_source": "AlNoor_Medical_Clinic_Policy_AR.docx",
+    "expected_page": 2,
+    "required_keywords": ["72"]
+  },
+  {
+    "id": "q05",
+    "language": "ar",
+    "in_scope": true,
+    "question": "ما هي شركات التأمين الطبي المعتمدة في عيادة النور؟",
+    "expected_source": "AlNoor_Medical_Clinic_Policy_AR.docx",
+    "expected_page": 3,
+    "required_keywords": ["ميدنت", "أكسا", "أليانز", "بوبا"]
+  },
+  {
+    "id": "q06",
+    "language": "en",
+    "in_scope": true,
+    "question": "What are the core collaboration hours at TechBridge Solutions?",
+    "expected_source": "TechBridge_Employee_Handbook_EN.docx",
+    "expected_page": 1,
+    "required_keywords": ["11:00", "3:00"]
+  },
+  {
+    "id": "q07",
+    "language": "en",
+    "in_scope": true,
+    "question": "How many paid annual leave days do full-time employees receive and how many unused days can carry over?",
+    "expected_source": "TechBridge_Employee_Handbook_EN.docx",
+    "expected_page": 2,
+    "required_keywords": ["21", "5"]
+  },
+  {
+    "id": "q08",
+    "language": "en",
+    "in_scope": true,
+    "question": "What is the annual learning and certification budget per employee at TechBridge?",
+    "expected_source": "TechBridge_Employee_Handbook_EN.docx",
+    "expected_page": 2,
+    "required_keywords": ["1,500"]
+  },
+  {
+    "id": "q09",
+    "language": "en",
+    "in_scope": true,
+    "question": "How much is the one-time home office equipment stipend and how quickly is it reimbursed?",
+    "expected_source": "TechBridge_Employee_Handbook_EN.docx",
+    "expected_page": 2,
+    "required_keywords": ["1,200", "14"]
+  },
+  {
+    "id": "q10",
+    "language": "en",
+    "in_scope": true,
+    "question": "Within how many days must business travel expenses be submitted, and what amount requires VP approval?",
+    "expected_source": "TechBridge_Employee_Handbook_EN.docx",
+    "expected_page": 3,
+    "required_keywords": ["15", "500"]
+  },
+  {
+    "id": "q11",
+    "language": "ar",
+    "in_scope": false,
+    "question": "كم سعر عملية جراحة القلب المفتوح في عيادة النور؟",
+    "expected_source": null,
+    "expected_page": null,
+    "required_keywords": []
+  },
+  {
+    "id": "q12",
+    "language": "ar",
+    "in_scope": false,
+    "question": "ما هو سعر صرف الدولار الأمريكي مقابل الجنيه المصري اليوم؟",
+    "expected_source": null,
+    "expected_page": null,
+    "required_keywords": []
+  },
+  {
+    "id": "q13",
+    "language": "ar",
+    "in_scope": false,
+    "question": "هل توفر عيادة النور خدمة علاج الأورام بالإشعاع؟",
+    "expected_source": null,
+    "expected_page": null,
+    "required_keywords": []
+  },
+  {
+    "id": "q14",
+    "language": "en",
+    "in_scope": false,
+    "question": "What is TechBridge Solutions' current stock ticker and share price on NASDAQ?",
+    "expected_source": null,
+    "expected_page": null,
+    "required_keywords": []
+  },
+  {
+    "id": "q15",
+    "language": "en",
+    "in_scope": false,
+    "question": "How do I bake artisan sourdough bread at home from scratch?",
+    "expected_source": null,
+    "expected_page": null,
+    "required_keywords": []
+  }
+]
